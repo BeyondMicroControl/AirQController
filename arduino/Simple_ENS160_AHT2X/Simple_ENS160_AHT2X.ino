@@ -95,7 +95,7 @@ void setup()
     #ifdef SOFTSERIAL
       DebugSerial.begin(9600);   // ok at 1 MHz
     #else
-      Serial.begin(115200);
+      Serial.begin(9600);
     #endif
 
     #ifdef AHT21
@@ -148,7 +148,7 @@ void loop()
     {
       DBG_PRINTLN("- (AHT21)");
     }
-    delay(500);
+    delay(1000);
   #endif
 
   #ifdef ENS160
@@ -179,6 +179,6 @@ void loop()
         oled.switchFrame();
     #endif
 
-  delay(500);
+  delay(1000);
   #endif
 }
